@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="images/cover.png" width="620" alt="FullFrame 满帧"/>
+<img src="images/cover.png" width="620" alt="FULLFPS 满帧"/>
 
-# FullFrame · 满帧
+# FULLFPS · 满帧
 
 **全游戏帧率优化工具 · Windows 游戏玩家的桌面管家**
 
@@ -19,9 +19,9 @@
 
 ---
 
-FullFrame 是一款面向 Windows 游戏玩家的桌面优化工具：一键优化 + 硬件体检 + 帧率实测，同时把一套 macOS 风格的桌面体验（菜单栏、Dock、主题工坊、小组件）带进 Windows。**不改游戏文件、不装内核驱动、不碰游戏进程。**
+FULLFPS（满帧）是一款面向 Windows 游戏玩家的桌面优化工具：一键优化 + 硬件体检 + 帧率实测，同时把一套 macOS 风格的桌面体验（菜单栏、Dock、主题工坊、小组件）带进 Windows。**不改游戏文件、不装内核驱动、不碰游戏进程。**
 
-> ⚠️ 市面上有打着「优化」幌子偷算力挖矿的软件。FullFrame 把自己的开销全部摊开实测，并给出三步自查方法，欢迎任何人验证——见下方[透明度章节](#它自己占多少-overhead--transparency)。
+> ⚠️ 市面上有打着「优化」幌子偷算力挖矿的软件。FULLFPS 把自己的开销全部摊开实测，并给出三步自查方法，欢迎任何人验证——见下方[透明度章节](#它自己占多少-overhead--transparency)。
 
 ## 🖼 界面总览（v1.3.1 实机截图）
 
@@ -135,6 +135,6 @@ Freeware（免费软件）。仅供个人使用，禁止二次分发捆绑。
 
 <div align="center">
 
-**满帧 FullFrame —— 只做一件事：让每一帧都是满帧。**
+**满帧 FULLFPS —— 只做一件事：让每一帧都是满帧。**
 
 </div>
