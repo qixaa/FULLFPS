@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/cover.png?v=131f" width="620" alt="FULLFPS 满帧"/>
+<img src="images/cover_fullfps.png" width="620" alt="FULLFPS 满帧"/>
 
 # FULLFPS · 满帧
 
