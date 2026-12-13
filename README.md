@@ -8,12 +8,12 @@
 
 *Game FPS optimization & desktop toolkit for Windows. No source poking, no drivers, no GPU abuse.*
 
-[![Version](https://img.shields.io/github/v/release/qixaa/FullFrame?label=version&color=007ec6)](https://github.com/qixaa/FullFrame/releases)
+[![Version](https://img.shields.io/github/v/release/qixaa/FULLFPS?label=version&color=007ec6)](https://github.com/qixaa/FULLFPS/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey)](#%E4%B8%8B%E8%BD%BD-download)
 [![Overhead](https://img.shields.io/badge/GPU%20idle-0%25-brightgreen)](#%E5%AE%83%E8%87%AA%E5%B7%B1%E5%8D%A0%E5%A4%9A%E5%B0%91-overhead--transparency)
 [![License](https://img.shields.io/badge/license-freeware-orange)](#%E8%AE%B8%E5%8F%AF-license)
 
-**[⬇ 下载最新版 (Download)](https://github.com/qixaa/FullFrame/releases/latest)** · [官网 fullfps.com](https://fullfps.com/#download)
+**[⬇ 下载最新版 (Download)](https://github.com/qixaa/FULLFPS/releases/latest)** · [官网 fullfps.com](https://fullfps.com/#download)
 
 </div>
 
@@ -104,7 +104,7 @@ FULLFPS（满帧）是一款面向 Windows 游戏玩家的桌面优化工具：�
 ## ⬇ 下载 (Download)
 
 - **官网高速下载（安装版，推荐）**：https://fullfps.com/#download
-- **GitHub Release（安装版备用）**：[releases/latest](https://github.com/qixaa/FullFrame/releases/latest)
+- **GitHub Release（安装版备用）**：[releases/latest](https://github.com/qixaa/FULLFPS/releases/latest)
 - **绿色便携版（免安装）**：加入官方 QQ 群 **[1125964330](https://qm.qq.com/q/4VTdImU4XK)** 在群文件免费获取（同时提供内测新功能抢先体验与卡顿排查）
 
 系统要求：Windows 10 / 11（64 位）。安装版 83.6 MB（v1.3.1）。
