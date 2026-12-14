@@ -23,7 +23,7 @@ FULLFPS（满帧）是一款面向 Windows 游戏玩家的桌面优化工具：�
 
 > ⚠️ 市面上有打着「优化」幌子偷算力挖矿的软件。FULLFPS 把自己的开销全部摊开实测，并给出三步自查方法，欢迎任何人验证——见下方[透明度章节](#它自己占多少-overhead--transparency)。
 
-## 🖼 界面总览（v1.3.2 实机截图）
+## 🖼 界面总览（v1.3.3 实机截图）
 
 ![纯净模式首页](images/ui-lite-home.png)
 *纯净模式 —— 启动即见的一屏主页：一键启动满帧、游戏护航，底部 Dock 直达全部功能*
@@ -107,13 +107,13 @@ FULLFPS（满帧）是一款面向 Windows 游戏玩家的桌面优化工具：�
 - **GitHub Release（安装版备用）**：[releases/latest](https://github.com/qixaa/FULLFPS/releases/latest)
 - **绿色便携版（免安装）**：加入官方 QQ 群 **[1125964330](https://qm.qq.com/q/4VTdImU4XK)** 在群文件免费获取（同时提供内测新功能抢先体验与卡顿排查）
 
-系统要求：Windows 10 / 11（64 位）。安装版 83.6 MB（v1.3.2）。
+系统要求：Windows 10 / 11（64 位）。安装版 83.6 MB（v1.3.3）。
 
 SHA-256 校验：
 
 ```
-安装版          0b0a4bc8af6813fa09a1812fc3f38fd69dfd17ff5591ef3fd1e9136015ba455c
-便携版（群文件） 0b0a4bc8af6813fa09a1812fc3f38fd69dfd17ff5591ef3fd1e9136015ba455c
+安装版          01751e2db525c267a703eea556b7648f77d0974eb9d1037c56a816a855d08637
+便携版（群文件） 01751e2db525c267a703eea556b7648f77d0974eb9d1037c56a816a855d08637
 ```
 
 ## ❓ FAQ
