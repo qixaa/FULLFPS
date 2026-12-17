@@ -105,7 +105,7 @@ FULLFPS（满帧）是一款面向 Windows 游戏玩家的桌面优化工具：�
 
 - **官网高速下载（安装版，推荐）**：https://fullfps.com/#download
 - **GitHub Release（安装版备用）**：[releases/latest](https://github.com/qixaa/FULLFPS/releases/latest)
-- **绿色便携版（免安装）**：加入官方 QQ 群 **[1125964330](https://qm.qq.com/q/4VTdImU4XK)** 在群文件免费获取（同时提供内测新功能抢先体验与卡顿排查）
+- **绿色便携版（免安装）**：加入官方 QQ ②群 **[550215960](https://qm.qq.com/q/77zRwocC0U)**（①群已满）在群文件免费获取（同时提供内测新功能抢先体验与卡顿排查）
 
 系统要求：Windows 10 / 11（64 位）。安装版 83.6 MB（v1.3.3）。
 
