@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/cover_fullfps.png" width="620" alt="FULLFPS 满帧"/>
+<img src="https://fullfps.com/assets/icon.png" width="108" alt="FULLFPS 满帧"/>
 
 # FULLFPS · 满帧
 
@@ -23,7 +23,7 @@ FULLFPS（满帧）是一款面向 Windows 游戏玩家的桌面优化工具：�
 
 > ⚠️ 市面上有打着「优化」幌子偷算力挖矿的软件。FULLFPS 把自己的开销全部摊开实测，并给出三步自查方法，欢迎任何人验证——见下方[透明度章节](#它自己占多少-overhead--transparency)。
 
-## 🖼 界面总览（v1.3.5 实机截图）
+## 🖼 界面总览（实机截图）
 
 ![纯净模式首页](images/ui-lite-home.png)
 *纯净模式 —— 启动即见的一屏主页：一键启动满帧、游戏护航，底部 Dock 直达全部功能*
@@ -35,7 +35,11 @@ FULLFPS（满帧）是一款面向 Windows 游戏玩家的桌面优化工具：�
 | ![插件市场](images/ui-market.png) | ![看板](images/ui-board.png) |
 | *插件市场：功能插件化，云端分发、即装即用* | *看板：每日密码房、特勤处推荐、人头计算器、画面设置推荐* |
 
-## 🆕 v1.3.5 亮点
+## 🆕 v1.3.6 亮点
+
+修复游戏护航点击无响应和旧插件接口报错。缺少插件时可以按需安装，停用后可直接前往插件市场启用。
+
+## 更多功能
 
 - **1% Low 实测与 6 皮肤 HUD**：修复逐帧 1% Low 与真实帧时间口径（15 秒 / 4096 帧逐帧 ms 滑动缓冲，输出真实 `fps_1low` 与 `frametime_ms`）；性能悬浮 HUD 新增 6 套超薄单行皮肤（刀锋墨玉 / 极简裸字 / 液态胶囊 / 黑金流线 / 素纸微条 / 脉冲示波）。
 - **灵动岛 · 歌词 · 液态玻璃**：灵动岛新增 5 种可切换时钟样式（数码 / 翻页 / 像素 / 大字日期 / 时间进度），接入与 Dock 同款液态玻璃外观、滚动歌词与音乐律动频谱。
@@ -51,7 +55,7 @@ FULLFPS OS 是满帧团队基于 Windows 11 深度定制的电竞系统，与满
 - **底座策略 OTA 热更新**：策略从官网拉取并经 Ed25519 验签，严格白名单注册表项 / 服务启动类型 / 电源 GUID，应用前自动留存回滚快照并支持一键回滚
 - **原生联动**：满帧自动识别 FULLFPS OS 底层环境，内置专属控制台、反作弊开赛体检（Secure Boot / TPM / VBS·HVCI / 测试模式 / 微软商店组件）与 Windows 更新临时放行
 
-> 安装满帧 1.3.5 后，在「工具箱」即可一键体验 FULLFPS OS。
+> 安装满帧 1.3.6 后，在「工具箱」即可一键体验 FULLFPS OS。
 
 ## ✨ 主要功能
 
@@ -125,13 +129,13 @@ FULLFPS OS 是满帧团队基于 Windows 11 深度定制的电竞系统，与满
 - **GitHub Release（安装版备用）**：[releases/latest](https://github.com/qixaa/FULLFPS/releases/latest)
 - **绿色便携版（免安装）**：加入官方 QQ 群 **[1125964330](https://qm.qq.com/q/atF4LIcs9O)** 在群文件免费获取（同时提供内测新功能抢先体验与卡顿排查）
 
-系统要求：Windows 10 / 11（64 位）。安装版 95.1 MB（v1.3.5），便携版 99.3 MB。
+系统要求：Windows 10 / 11（64 位）。安装版 95.1 MB（v1.3.6），便携版 99.4 MB。
 
 SHA-256 校验：
 
 ```
-安装版          cef768908dfef92742cacf3efe138a933338d7d679dc2545ddee5ff962c49acc
-便携版（群文件） eb253a5d954ecd08999e3494cb03089c82a80f8d8e34ce66c9ec1f7c302c751e
+安装版          710506d8ab88d1f66a694b3b3c155a89d08f50e37e08c751ed303a0ad7e9c360
+便携版（群文件） ae48b9acdb98c36bf3e56e4c7cd338c67df8084ba2b69ee5234a494c709fe536
 ```
 
 ## ❓ FAQ
