@@ -1,62 +1,38 @@
 <div align="center">
 
-
-
 <img src="https://fullfps.com/assets/icon.png" width="108" alt="FULLFPS 满帧"/>
-
-
 
 # FULLFPS · 满帧
 
-
-
 **全游戏帧率优化工具 · Windows 游戏玩家的桌面管家**
 
-
-
 *Game FPS optimization & desktop toolkit for Windows. No source poking, no drivers, no GPU abuse.*
-
-
 
 [![Version](https://img.shields.io/github/v/release/qixaa/FULLFPS?label=version&color=007ec6)](https://github.com/qixaa/FULLFPS/releases)
 
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey)](#%E4%B8%8B%E8%BD%BD-download)
+[![Engine](https://img.shields.io/badge/engine-C%2B%2B20%20%7C%200%20Python-6e6bff)](https://fullfps.com/changelog/)
+[![Installer](https://img.shields.io/badge/installer-4.93%20MB-22c55e)](https://fullfps.com/#download)
 
 [![Overhead](https://img.shields.io/badge/GPU%20idle-0%25-brightgreen)](#%E5%AE%83%E8%87%AA%E5%B7%B1%E5%8D%A0%E5%A4%9A%E5%B0%91-overhead--transparency)
 
 [![License](https://img.shields.io/badge/license-freeware-orange)](#%E8%AE%B8%E5%8F%AF-license)
 
-
-
 **[⬇ 下载最新版 (Download)](https://github.com/qixaa/FULLFPS/releases/latest)** · [官网 fullfps.com](https://fullfps.com/#download)
-
-
 
 </div>
 
-
-
 ---
-
-
 
 FULLFPS（满帧）是一款面向 Windows 游戏玩家的桌面优化工具：一键优化 + 硬件体检 + 帧率实测，同时把一套 macOS 风格的桌面体验（菜单栏、Dock、主题工坊、小组件）带进 Windows。**不改游戏文件、不装内核驱动、不碰游戏进程。**
 
-
-
 > ⚠️ 市面上有打着「优化」幌子偷算力挖矿的软件。FULLFPS 把自己的开销全部摊开实测，并给出三步自查方法，欢迎任何人验证——见下方[透明度章节](#它自己占多少-overhead--transparency)。
 
-
-
 ## 🖼 界面总览（实机截图）
-
-
 
 ![纯净模式首页](images/ui-lite-home.png)
 
 *纯净模式 —— 启动即见的一屏主页：一键启动满帧、游戏护航，底部 Dock 直达全部功能*
-
-
 
 | | |
 
@@ -70,32 +46,16 @@ FULLFPS（满帧）是一款面向 Windows 游戏玩家的桌面优化工具：�
 
 | *插件市场：功能插件化，云端分发、即装即用* | *看板：每日密码房、特勤处推荐、人头计算器、画面设置推荐* |
 
+## v2.0.0 重大更新 · 纯 C++20 原生重构与独立插件市场（强制更新）
 
+- **全面换血纯 C++20 原生架构（零 Python）**：统一底层为 Win32 + DirectComposition / Direct2D / D3D11 + 原生 ETW + 内嵌 Lua 5.4，单映像多角色宿主。安装包由 **96.4 MB 瘦身至 4.93 MB（-95%）**，主程序仅 **4.52 MB**，启动更快、常驻资源开销显著下降。
+- **主程序与 31 款原生插件彻底分离**：全部工具插件独立编译为 `ff_plugin_<id>.dll`，经 **FFP1 加密 + Ed25519 数字签名**后走独立 `plugins_next` 通道按需下载、热更新、3 版本回退与卸载，后续修插件无需重装主程序。
+- **全核心功能原生化就绪**：原生 ETW 实时抓帧、性能悬浮 HUD、Dock、顶部菜单栏、全景灵动岛、冰晶轻雾桌面、显卡伪装（多卡/残留识别 + 诊断日志）、社区双向桥与诊断包内存/页面文件分析全部就绪。
+- **安全加固与强制更新**：补齐命名管道提权 ACL、更新脚本防注入、DPAPI 凭据保护与严格 SHA-256 + Ed25519 校验；旧版（`< 2.0.0`）将收到强制更新提示。
 
-## 🆕 v1.3.11 亮点
-
-修复 Win11 预览版（28000）硬件监控与 HID 枚举引发的闪退并新增按系统 build 持久化熔断；升级桌面歌词「流光星轨弧」与「电影级字幕」浅深双壁纸可读性、25 秒失败重试及网易云/LRCLIB 多通道回退防翻唱打分；Dock 右侧系统区新增「随菜单栏自动 / 始终显示 / 始终隐藏」三态独立开关。
-
-## 更多功能
-
-
-
-- **1% Low 实测与 6 皮肤 HUD**：修复逐帧 1% Low 与真实帧时间口径（15 秒 / 4096 帧逐帧 ms 滑动缓冲，输出真实 `fps_1low` 与 `frametime_ms`）；性能悬浮 HUD 新增 6 套超薄单行皮肤（刀锋墨玉 / 极简裸字 / 液态胶囊 / 黑金流线 / 素纸微条 / 脉冲示波）。
-
-- **灵动岛 · 歌词 · 液态玻璃**：灵动岛新增 5 种可切换时钟样式（数码 / 翻页 / 像素 / 大字日期 / 时间进度），接入与 Dock 同款液态玻璃外观、滚动歌词与音乐律动频谱。
-
-- **插件市场** 本次同步更新 5 个插件（desktop_beauty 1.0.21 / perf_hud 1.0.28 / sentinel 1.0.19 / icc 1.2.9 / tool_shared 1.1.19）。请在插件市场更新已安装的插件，重启满帧生效。
-- **FULLFPS OS 生态整合**：满帧首页自动识别 FULLFPS OS，并支持一键打开原生控制台。
-
-
-
-## 🖥 FULLFPS OS 电竞系统
-
-
+## FULLFPS OS 电竞系统
 
 FULLFPS OS 是满帧团队基于 Windows 11 深度定制的电竞系统，与满帧客户端原生联动：
-
-
 
 - **双模切换**：极致竞技模式（精简后台与遥测、锁定性能策略）与日常兼容模式按需切换，开黑与日用不必二选一
 
@@ -105,15 +65,9 @@ FULLFPS OS 是满帧团队基于 Windows 11 深度定制的电竞系统，与满
 
 - **原生联动**：满帧自动识别 FULLFPS OS 底层环境，内置专属控制台、反作弊开赛体检（Secure Boot / TPM / VBS·HVCI / 测试模式 / 微软商店组件）与 Windows 更新临时放行
 
-
-
-> 安装满帧 1.3.11 后，在「工具箱」即可一键体验 FULLFPS OS。
-
-
+> 安装满帧 v2.0.0 后，在「工具箱」按需安装 **FULLFPS OS 电竞系统** 插件即可体验。
 
 ## ✨ 主要功能
-
-
 
 ### 🎮 游戏优化与体检
 
@@ -123,15 +77,9 @@ FULLFPS OS 是满帧团队基于 Windows 11 深度定制的电竞系统，与满
 
 - **帧率实测 / 跑分**：基于 PresentMon 的真实帧采集，不写死一个数字
 
-
-
 ### 🚀 开局引导：像一台精心调校的机器那样醒来
 
-
-
 双击图标后不是冷冰冰的加载条，而是一套电影感的启动引导：**权限请求 → 身份核验 → 硬件画像 → 欢迎**，每一幕都有独立的音效与节奏。
-
-
 
 | | |
 
@@ -141,19 +89,13 @@ FULLFPS OS 是满帧团队基于 Windows 11 深度定制的电竞系统，与满
 
 | *新用户走完整六幕（逐幕确认），老用户四拍快速通过——同一套视觉，两种节奏* | |
 
-
-
 - **新用户六幕引导**：首次启动逐步确认，管理员权限、账号、硬件环境一次看清
 
 - **老用户快速通道**：熟悉流程不再打扰，四拍直达主界面
 
 - **全程程序合成音效**：零素材、零网络，离线可复现
 
-
-
 ### 🖥 macOS 风格桌面体验
-
-
 
 | | |
 
@@ -167,8 +109,6 @@ FULLFPS OS 是满帧团队基于 Windows 11 深度定制的电竞系统，与满
 
 | *主题工坊：4 套主题 × 立绘 × 壁纸/图标/指针混搭，一键应用与还原* | *散热控制中心：CPU/机箱/显卡风扇统一调速* |
 
-
-
 ### 🧰 工具箱
 
 - **散热控制中心**：风扇统一调速，NVIDIA 显卡经 NVAPI 真实写入
@@ -177,19 +117,13 @@ FULLFPS OS 是满帧团队基于 Windows 11 深度定制的电竞系统，与满
 
 - **超频工作台**：P/E 核倍频、电压、内存时序接口与实时监测
 
-
-
 ### 🗣 小满 · 住在桌面上的语音桌宠
-
-
 
 <div align="center">
 
 <img src="images/xiaoman-pet.jpg" width="620" alt="小满语音桌宠"/>
 
 </div>
-
-
 
 - **全离线语音模型**（约 5MB 内置），断网可用，**不上传一个字**
 
@@ -199,15 +133,9 @@ FULLFPS OS 是满帧团队基于 Windows 11 深度定制的电竞系统，与满
 
 - **首字响应 1 秒级**：从 3.7 秒优化到 1 秒出头，像真人接话
 
-
-
 ## 🔍 它自己占多少（Overhead & Transparency）
 
-
-
-安装版静置状态实测，全部数据可用系统自带工具复核：
-
-
+全部数据可用系统自带工具复核（v2.0.0 纯 C++20 原生架构进一步降低了常驻内存与启动开销；以下为上一代基线参考，实测以当前机器任务管理器为准）：
 
 | 项目 | 实测 |
 
@@ -227,11 +155,7 @@ FULLFPS OS 是满帧团队基于 Windows 11 深度定制的电竞系统，与满
 
 | 外联域名 | 仅 fullfps.com 与 gitee.com（查更新） |
 
-
-
 ![开销实测](images/overhead-report.png)
-
-
 
 **三步自查：**
 
@@ -241,79 +165,47 @@ FULLFPS OS 是满帧团队基于 Windows 11 深度定制的电竞系统，与满
 
 3. `services.msc` 与设备管理器搜索 FullFrame → 应无结果
 
-
-
 ## ⬇ 下载 (Download)
-
-
 
 - **官网高速下载（安装版，推荐）**：https://fullfps.com/#download
 
 - **GitHub Release（安装版备用）**：[releases/latest](https://github.com/qixaa/FULLFPS/releases/latest)
 
 - **绿色便携版（免安装）**：加入官方 QQ 群 **[1125964330](https://qm.qq.com/q/atF4LIcs9O)** 在群文件免费获取（同时提供内测新功能抢先体验与卡顿排查）
+- **独立插件通道**：31 款原生插件托管于 `fullfps.com/plugins_next/`，客户端内按需安装、验签热更、回退与卸载
 
-
-
-系统要求：Windows 10 / 11（64 位）。安装版 96.4 MB（v1.3.11），便携版 100.8 MB。
-
-
+系统要求：Windows 10 / 11（64 位）。安装版 **4.93 MB**（v2.0.0，纯精简主程序，31 款插件按需下载），便携版单文件 **4.52 MB**。
 
 SHA-256 校验：
 
-
-
 ```
-
-安装版          33661cf824b506ad3bf0911a1aace1c3d2fa29e7bd338538d317f93f8a88f707
-
-便携版（群文件） db77981dbbc781a0b84a5d06edfe2fd00d03a8d1a894abbd888a8c7cba27a755
-
+安装版 FullFrame_Setup_2.0.0.exe  c11613f92807cc223f2f1e6427f2fa44621d0ed0afcc8435440366de21481c94
+单文件 FullFrame.exe（群文件）     254de13e8c58063e69e855ef13d6226898df4a0bf0e008c7d59662093425e5fa
 ```
-
-
 
 ## ❓ FAQ
-
-
 
 **会被杀毒软件报毒吗？**
 
 软件未签名，部分杀软可能误报。安装时会自动申请加入 Windows Defender 白名单；360/火绒等请手动放行。
 
-
-
 **安全吗？会动我的游戏吗？**
 
 只调系统侧配置，不修改任何游戏文件，不注入游戏进程，检测项与优化项分离。
-
-
 
 **优化效果因人而异吗？**
 
 是。帧率提升取决于机器瓶颈所在，所以软件同时提供体检和跑分，让你先看清瓶颈再优化。
 
-
-
 ## 📄 License
-
-
 
 Freeware（免费软件）。仅供个人使用，禁止二次分发捆绑。
 
-
-
 ---
-
-
 
 <div align="center">
 
-
-
 **满帧 FULLFPS —— 只做一件事：让每一帧都是满帧。**
-
-
 
 </div>
 
